@@ -1,10 +1,10 @@
 # Hi there, I'm Alradenn Ibno 👋
 
-I am a Full-Stack Software Engineer with an IT background, specializing in high-performance backend architecture, secure transaction workflows, and distributed systems design. I focus on engineering resilient, enterprise-ready software from development to cloud deployment.
+I am a Full-Stack Software Engineer building tested, containerized Node.js/TypeScript APIs with PostgreSQL and Redis.
 
 ---
 
-## ⚡ Active Projects & Engineering Highlights
+## ⚡ Projects Highlights
 
 ### 🛒 [E-Commerce Engine / Store Backend](https://github.com/reidenX/e-commerce-store)
 A containerized e-commerce engine live-deployed to the cloud. Designed to mimic enterprise system design, security, and traffic protections.
@@ -16,7 +16,7 @@ A containerized e-commerce engine live-deployed to the cloud. Designed to mimic 
 ### 💬 [X-Clone Social Media Web App](https://github.com/reidenX/x-clone)
 A full-stack, responsive real-time web application featuring a highly optimized live database messaging system and component scaling.
 *   **Real-Time Chat:** utilized Socket.IO for instant chat updates
-*   **Optimic UI Updates:** Improves perceived performance by temporarily updating the state giving instant user feedback
+*   **Optimistic UI Updates:** Improves perceived performance by temporarily updating the state giving instant user feedback
 *   **Graceful Shutdown:** Listens for OS signals (SIGINT and SIGTERM) and handles unfinished processes to prevent data loss
 
 ---
@@ -40,5 +40,5 @@ A full-stack, responsive real-time web application featuring a highly optimized 
 ---
 
 ### 🌐 Let's Connect!
-*   **LinkedIn:** [https://www.linkedin.com/in/alradenn-ibno-a678801b9/]
-*   **Email:** [alradennibno@gmail.com]
+*   **LinkedIn:** [click here](https://www.linkedin.com/in/alradenn-ibno-a678801b9/)
+*   **Email:** [click here](alradennibno@gmail.com)
